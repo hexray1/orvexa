@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORVEXA — The Global Operating System Company | Path to $25 Billion</title>
+<meta name="description" content="ORVEXA combines the winning algorithms of the world's biggest companies — search, cloud, commerce, payments, social graph, AI compute and super-app distribution — into one global operating system for business and life.">
+<meta property="og:title" content="ORVEXA — One Company. Every Engine.">
+<meta property="og:description" content="The combined playbook of Google, Amazon, Microsoft, Apple, Meta, NVIDIA, Stripe and the super-apps — rebuilt for the AI-agent era.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2300e5ff'/><stop offset='1' stop-color='%237c4dff'/></linearGradient></defs><circle cx='50' cy='50' r='38' fill='none' stroke='url(%23g)' stroke-width='10'/><circle cx='50' cy='50' r='12' fill='url(%23g)'/></svg>">
+<style>
+:root{--bg:#04060f;--bg2:#070b1c;--card:#0b1128;--line:rgba(120,160,255,.16);--txt:#eef2ff;--mut:#9fb0d8;--cy:#00e5ff;--vi:#7c4dff;--gr:#00e676;--am:#ffb300;--pk:#ff4081}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;overflow-x:hidden}
+::selection{background:var(--vi);color:#fff}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.grad{background:linear-gradient(92deg,var(--cy),var(--vi) 55%,var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(16px);background:rgba(4,6,15,.72);border-bottom:1px solid var(--line)}
+.navin{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:3px;font-size:20px}
+.logo svg{width:34px;height:34px}
+.navlinks{display:flex;gap:28px;font-size:14px;color:var(--mut);font-weight:600}
+.navlinks a:hover{color:#fff}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:800;font-size:15px;background:linear-gradient(92deg,var(--cy),var(--vi));color:#fff;border:none;cursor:pointer;transition:.25s;box-shadow:0 8px 32px rgba(124,77,255,.4)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 42px rgba(0,229,255,.45)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--txt)}
+@media(max-width:860px){.navlinks{display:none}}
+header{position:relative;padding:168px 0 90px;text-align:center;overflow:hidden}
+#stars{position:absolute;inset:0;width:100%;height:100%;opacity:.85}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.orb1{width:520px;height:520px;background:#123a8f;top:-180px;left:-120px}
+.orb2{width:460px;height:460px;background:#3d1470;top:-60px;right:-140px}
+.hero{position:relative;z-index:2}
+.pill{display:inline-block;padding:8px 18px;border:1px solid var(--line);border-radius:999px;font-size:13px;font-weight:700;color:var(--cy);background:rgba(0,229,255,.06);letter-spacing:1px}
+h1{font-size:clamp(42px,7.4vw,86px);line-height:1.04;font-weight:900;letter-spacing:-1.5px;margin:26px 0 20px}
+.sub{max-width:820px;margin:0 auto;color:var(--mut);font-size:clamp(16px,2.2vw,20px);line-height:1.65}
+.herocta{margin-top:38px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:74px;position:relative;z-index:2}
+.stat{background:rgba(11,17,40,.72);border:1px solid var(--line);border-radius:20px;padding:26px 14px;backdrop-filter:blur(8px)}
+.stat b{font-size:clamp(26px,3.6vw,40px);font-weight:900;display:block}
+.stat span{color:var(--mut);font-size:13px;font-weight:600;letter-spacing:.4px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+section{padding:96px 0}
+.kicker{color:var(--cy);font-weight:800;letter-spacing:3px;font-size:13px;text-transform:uppercase;text-align:center}
+h2{font-size:clamp(30px,4.6vw,52px);font-weight:900;text-align:center;letter-spacing:-1px;margin:14px 0 16px;line-height:1.12}
+.lead{text-align:center;color:var(--mut);max-width:800px;margin:0 auto 54px;font-size:17px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.card{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:24px;padding:30px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:rgba(0,229,255,.45);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.card .ic{font-size:36px;margin-bottom:16px}
+.card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+.card p{color:var(--mut);line-height:1.65;font-size:15px}
+.card .src{margin-top:16px;font-size:12px;font-weight:800;letter-spacing:1px;color:var(--am);text-transform:uppercase}
+.card .rev{margin-top:8px;font-size:14px;color:var(--gr);font-weight:700}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;overflow:hidden;white-space:nowrap;background:rgba(11,17,40,.5)}
+.ticker div{display:inline-block;animation:tick 34s linear infinite;font-weight:800;letter-spacing:2px;color:var(--mut);font-size:15px}
+.ticker b{color:var(--txt)}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.fly{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media(max-width:900px){.fly{grid-template-columns:1fr}}
+.step{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.step .n{flex:0 0 46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;background:linear-gradient(135deg,var(--cy),var(--vi));color:#fff}
+.step h4{font-size:18px;margin-bottom:5px}
+.step p{color:var(--mut);line-height:1.6;font-size:15px}
+.sim{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:28px;padding:38px}
+.simgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:44px;align-items:center}
+@media(max-width:900px){.simgrid{grid-template-columns:1fr}}
+.slider{margin:22px 0}
+.slider label{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-bottom:10px}
+.slider label output{color:var(--cy)}
+input[type=range]{width:100%;accent-color:var(--vi);height:6px;cursor:pointer}
+.simout{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.simout div{background:rgba(0,229,255,.05);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.simout b{font-size:26px;display:block}
+.simout span{color:var(--mut);font-size:12px;font-weight:700;letter-spacing:.5px}
+canvas#chart{width:100%;height:300px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:17px 20px;text-align:left;font-size:15px;border-bottom:1px solid var(--line)}
+th{background:rgba(124,77,255,.14);font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+td{color:var(--mut)}td:first-child{color:var(--txt);font-weight:700}
+tr:last-child td{border-bottom:none}
+.road{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+@media(max-width:960px){.road{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.road{grid-template-columns:1fr}}
+.phase{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.phase .yr{color:var(--cy);font-weight:900;letter-spacing:1px;font-size:14px}
+.phase h4{margin:10px 0;font-size:19px}
+.phase p{color:var(--mut);font-size:14px;line-height:1.65}
+.phase .tgt{margin-top:14px;color:var(--gr);font-weight:800}
+.price{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media(max-width:960px){.price{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.price{grid-template-columns:1fr}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;text-align:center}
+.plan.hot{border-color:var(--vi);background:linear-gradient(170deg,rgba(124,77,255,.18),var(--card));transform:scale(1.03)}
+.plan h4{letter-spacing:2px;font-size:14px;color:var(--mut)}
+.plan .amt{font-size:42px;font-weight:900;margin:14px 0 4px}
+.plan ul{list-style:none;margin:22px 0;color:var(--mut);font-size:14.5px;line-height:2.1;text-align:left}
+.plan ul li:before{content:"✓ ";color:var(--gr);font-weight:900}
+.faq{max-width:840px;margin:0 auto}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 26px;margin-bottom:14px}
+summary{font-weight:800;cursor:pointer;font-size:17px}
+details p{color:var(--mut);line-height:1.7;margin-top:12px;font-size:15px}
+.cta{text-align:center;background:radial-gradient(ellipse at center,rgba(124,77,255,.25),transparent 65%);border:1px solid var(--line);border-radius:32px;padding:76px 30px}
+footer{border-top:1px solid var(--line);padding:54px 0 40px;color:var(--mut);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.7,.3,1)}
+.reveal.on{opacity:1;transform:none}
+.note{font-size:12.5px;color:#6d7ea8;text-align:center;margin-top:26px;line-height:1.6}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin">
+<a class="logo" href="#"><svg viewBox="0 0 100 100"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#7c4dff"/></linearGradient></defs><circle cx="50" cy="50" r="38" fill="none" stroke="url(#lg)" stroke-width="10"/><circle cx="50" cy="50" r="12" fill="url(#lg)"/></svg>ORVEXA</a>
+<div class="navlinks"><a href="#engines">Engines</a><a href="#algorithm">Algorithm</a><a href="#simulator">$25B Simulator</a><a href="#roadmap">Roadmap</a><a href="#pricing">Pricing</a></div>
+<a class="btn" href="#join" style="padding:11px 22px">Join the Future</a>
+</div></nav>
+
+<header>
+<canvas id="stars"></canvas><div class="orb orb1"></div><div class="orb orb2"></div>
+<div class="wrap hero">
+<span class="pill">🌍 ONE COMPANY · EVERY ENGINE · BUILT FOR 2035</span>
+<h1>The Global Operating<br>System for <span class="grad">Business &amp; Life</span></h1>
+<p class="sub">ORVEXA takes the proven money algorithms of the world's biggest companies — Google's intent engine, Amazon's flywheel, Microsoft's enterprise lock-in, Apple's ecosystem, Meta's social graph, NVIDIA's AI compute, Stripe's payment rails and the Asian super-app — and combines them into one AI-agent-native company, starting from India, built for the whole world.</p>
+<div class="herocta"><a class="btn" href="#simulator">Run the $25B Simulator →</a><a class="btn ghost" href="#engines">Explore the 9 Engines</a></div>
+<div class="stats">
+<div class="stat"><b class="grad">$25B</b><span>VALUATION TARGET · 2035</span></div>
+<div class="stat"><b data-count="9">0</b><span>REVENUE ENGINES</span></div>
+<div class="stat"><b data-count="190">0</b><span>COUNTRIES IN PLAN</span></div>
+<div class="stat"><b data-count="100">0</b><span>MILLION USERS TARGET</span></div>
+</div>
+</div>
+</header>
+
+<div class="ticker"><div id="tick"></div></div>
+
+<section id="engines"><div class="wrap">
+<p class="kicker">The Combination</p>
+<h2>9 Engines. <span class="grad">One Flywheel.</span></h2>
+<p class="lead">Every giant on Earth won with one core algorithm. ORVEXA's final decision: don't copy one company — combine all nine winning algorithms so each engine feeds users, data and revenue into the others.</p>
+<div class="grid" id="engineGrid"></div>
+</div></section>
+
+<section id="algorithm" style="background:var(--bg2)"><div class="wrap">
+<p class="kicker">How It Works</p>
+<h2>The ORVEXA <span class="grad">Algorithm</span></h2>
+<p class="lead">This is exactly how the giants compound — and the loop ORVEXA runs every single day.</p>
+<div class="fly">
+<div>
+<div class="step"><div class="n">1</div><div><h4>Acquire free, forever</h4><p>Free AI tools, search answers, content and utilities pull users in at near-zero cost — the Google + Meta playbook. Distribution first, monetisation second.</p></div></div>
+<div class="step"><div class="n">2</div><div><h4>Capture intent &amp; identity</h4><p>One ORVEXA ID across every product. Every search, purchase and chat teaches the system what the user wants next — the data moat.</p></div></div>
+<div class="step"><div class="n">3</div><div><h4>Agents do the work</h4><p>AI agents book, buy, sell, write, support and automate for the user and for businesses. Software stops being a tool and becomes the worker — the OpenAI + NVIDIA layer.</p></div></div>
+<div class="step"><div class="n">4</div><div><h4>Money flows through ORVEXA</h4><p>Payments, commerce, subscriptions and ads all settle on ORVEXA rails. A small % of a giant flow beats a big % of a small one — the Stripe + Amazon rule.</p></div></div>
+<div class="step"><div class="n">5</div><div><h4>Reinvest &amp; compound</h4><p>Profits buy more compute, more free tools, lower prices and new countries. Cheaper → more users → more data → better AI → cheaper again. The flywheel never stops.</p></div></div>
+</div>
+<div class="sim" style="text-align:center">
+<svg viewBox="0 0 400 400" style="width:100%;max-width:420px">
+<defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#ff4081"/></linearGradient></defs>
+<circle cx="200" cy="200" r="150" fill="none" stroke="url(#fg)" stroke-width="3" stroke-dasharray="10 8"><animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="26s" repeatCount="indefinite"/></circle>
+<circle cx="200" cy="200" r="62" fill="rgba(124,77,255,.16)" stroke="#7c4dff"/>
+<text x="200" y="194" text-anchor="middle" fill="#fff" font-weight="900" font-size="21">ORVEXA</text>
+<text x="200" y="218" text-anchor="middle" fill="#9fb0d8" font-size="12">ONE ID · ONE WALLET</text>
+<g fill="#eef2ff" font-size="14" font-weight="700" text-anchor="middle">
+<text x="200" y="34">USERS</text><text x="356" y="128">DATA</text><text x="318" y="330">AI AGENTS</text>
+<text x="82" y="330">REVENUE</text><text x="44" y="128">COMPUTE</text></g>
+<g fill="#00e5ff"><circle cx="200" cy="50" r="7"/><circle cx="330" cy="125" r="7"/><circle cx="288" cy="322" r="7"/><circle cx="112" cy="322" r="7"/><circle cx="70" cy="125" r="7"/></g>
+</svg>
+<p style="color:var(--mut);line-height:1.7">Users create data. Data trains agents. Agents move money. Revenue buys compute. Compute makes everything cheaper and smarter — which brings more users.</p>
+</div>
+</div>
+</div></section>
+
+<section id="simulator"><div class="wrap">
+<p class="kicker">The Math</p>
+<h2>Path to <span class="grad">$25 Billion</span> — Live Simulator</h2>
+<p class="lead">Drag the sliders. This is the same arithmetic behind every giant: users × revenue per user × valuation multiple. No magic — just scale, retention and margin.</p>
+<div class="sim"><div class="simgrid">
+<div>
+<div class="slider"><label>Active users <output id="oUsers">25M</output></label><input type="range" id="rUsers" min="1" max="200" value="25"></div>
+<div class="slider"><label>Revenue / user / month <output id="oArpu">$6</output></label><input type="range" id="rArpu" min="1" max="40" value="6"></div>
+<div class="slider"><label>Net margin <output id="oMargin">28%</output></label><input type="range" id="rMargin" min="5" max="50" value="28"></div>
+<div class="slider"><label>Valuation multiple (× profit) <output id="oMult">22×</output></label><input type="range" id="rMult" min="8" max="40" value="22"></div>
+<div class="simout">
+<div><b id="sRev" class="grad">$1.8B</b><span>ANNUAL REVENUE</span></div>
+<div><b id="sProfit" class="grad">$504M</b><span>ANNUAL PROFIT</span></div>
+<div><b id="sVal" class="grad">$11.1B</b><span>COMPANY VALUE</span></div>
+<div><b id="sGap" class="grad">44%</b><span>OF $25B TARGET</span></div>
+</div>
+</div>
+<div><canvas id="chart" width="640" height="300"></canvas>
+<p class="note">10-year compounding path at current settings. Illustrative model, not a financial promise — the target is earned by execution, users and revenue.</p></div>
+</div></div>
+</div></section>
+
+<section style="background:var(--bg2)"><div class="wrap">
+<p class="kicker">Giants Decoded</p>
+<h2>What Each Giant Taught Us</h2>
+<p class="lead">Deep research, one final decision: take the algorithm, not the logo. Original execution, combined system.</p>
+<div style="overflow-x:auto"><table>
+<tr><th>Company</th><th>Core Algorithm</th><th>How Money Is Made</th><th>ORVEXA Version</th></tr>
+<tr><td>Google</td><td>Own the question</td><td>Ads on intent</td><td>AI answer engine + intent ads</td></tr>
+<tr><td>Amazon</td><td>Flywheel: price ↓ users ↑ sellers ↑</td><td>Commerce + AWS cloud</td><td>Marketplace + agent cloud</td></tr>
+<tr><td>Microsoft</td><td>Enterprise lock-in</td><td>SaaS subscriptions</td><td>Business OS subscription</td></tr>
+<tr><td>Apple</td><td>Ecosystem switching cost</td><td>Hardware + services</td><td>One ID, wallet &amp; agent everywhere</td></tr>
+<tr><td>Meta</td><td>Social graph + attention</td><td>Targeted advertising</td><td>Creator graph + AI content</td></tr>
+<tr><td>NVIDIA</td><td>Sell the shovels</td><td>AI chips + CUDA moat</td><td>Agent compute cloud</td></tr>
+<tr><td>Stripe / Shopify</td><td>Own the rails</td><td>% of every transaction</td><td>Payments + store infrastructure</td></tr>
+<tr><td>OpenAI</td><td>Intelligence as a service</td><td>API + subscriptions</td><td>Agent workforce platform</td></tr>
+<tr><td>Super-apps (WeChat/Grab/Jio)</td><td>Everything in one app</td><td>Cross-sell every service</td><td>ORVEXA super-app for emerging world</td></tr>
+<tr><td>Berkshire Hathaway</td><td>Capital allocation</td><td>Compound cash into assets</td><td>Profit → compute, products, countries</td></tr>
+</table></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+<p class="kicker">Execution</p>
+<h2>2026 → 2035: <span class="grad">The Domination Roadmap</span></h2>
+<p class="lead">Start where distribution is cheapest and pain is biggest — India's MSMEs and Tier 2/3 markets — then expand to the emerging world, then everywhere.</p>
+<div class="road">
+<div class="phase reveal"><div class="yr">2026 · FOUNDATION</div><h4>Launch the core</h4><p>ORVEXA ID, free AI tools, agent platform v1, business websites + WhatsApp/Telegram distribution. First paying MSMEs.</p><div class="tgt">Target: 100K users</div></div>
+<div class="phase reveal"><div class="yr">2027–28 · TRACTION</div><h4>Money rails on</h4><p>Payments, commerce stores, subscriptions and ads switch on. Agent workforce for sales, support and operations.</p><div class="tgt">Target: 5M users · $10M ARR</div></div>
+<div class="phase reveal"><div class="yr">2029–30 · SCALE</div><h4>Emerging-world expansion</h4><p>SE Asia, Middle East, Africa, Latin America. Local languages, local payments, local partners. Compute cloud opens.</p><div class="tgt">Target: 30M users · $250M ARR</div></div>
+<div class="phase reveal"><div class="yr">2031–33 · PLATFORM</div><h4>Developers &amp; ecosystem</h4><p>Agent store, APIs, third-party builders earning on ORVEXA. Enterprise OS for global companies.</p><div class="tgt">Target: 70M users · $1B ARR</div></div>
+<div class="phase reveal"><div class="yr">2034–35 · DOMINANCE</div><h4>Global operating system</h4><p>100M+ users, 190 countries, nine engines compounding. The default layer between people, business and AI.</p><div class="tgt">Target: $25B valuation</div></div>
+</div>
+</div></section>
+
+<section id="pricing" style="background:var(--bg2)"><div class="wrap">
+<p class="kicker">Pricing</p>
+<h2>Free to Start. <span class="grad">Built to Scale.</span></h2>
+<p class="lead">The giant's rule: free brings the crowd, power users and businesses pay for everyone.</p>
+<div class="price">
+<div class="plan reveal"><h4>FREE</h4><div class="amt">$0</div><p style="color:var(--mut)">forever</p><ul><li>AI assistant &amp; answers</li><li>10 free AI tools</li><li>ORVEXA ID + wallet</li><li>Community access</li></ul><a class="btn ghost" href="#join">Start Free</a></div>
+<div class="plan reveal"><h4>CREATOR</h4><div class="amt">$6</div><p style="color:var(--mut)">/ month · ₹499</p><ul><li>Unlimited AI tools</li><li>Content &amp; video agents</li><li>Store + payments</li><li>Priority compute</li></ul><a class="btn ghost" href="#join">Go Creator</a></div>
+<div class="plan hot reveal"><h4>BUSINESS</h4><div class="amt">$19</div><p style="color:var(--mut)">/ month · ₹1,599</p><ul><li>Full agent workforce</li><li>Sales + support automation</li><li>CRM, ads &amp; analytics</li><li>Team seats included</li></ul><a class="btn" href="#join">Grow My Business</a></div>
+<div class="plan reveal"><h4>ENTERPRISE</h4><div class="amt">Custom</div><p style="color:var(--mut)">global scale</p><ul><li>Private agent cloud</li><li>APIs &amp; integrations</li><li>SLA + dedicated support</li><li>190-country rollout</li></ul><a class="btn ghost" href="#join">Talk to Us</a></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<p class="kicker">Questions</p>
+<h2>Straight Answers</h2>
+<div class="faq" style="margin-top:44px">
+<details><summary>Is ORVEXA already a $25 billion company?</summary><p>No — and we will never fake it. $25 billion is the 2035 target. The simulator above shows the exact math required: roughly 100M users, healthy revenue per user, strong margins and a platform multiple. Every giant started at zero; the difference is the algorithm and relentless execution.</p></details>
+<details><summary>Why combine nine companies instead of copying one?</summary><p>Because each giant's algorithm covers another's weakness. Free tools (Google/Meta) acquire users, agents (OpenAI/NVIDIA) do the work, commerce and payments (Amazon/Stripe) capture the money, subscriptions (Microsoft/Apple) stabilise revenue, and the super-app keeps everything in one place. Combined, churn drops and revenue per user multiplies.</p></details>
+<details><summary>Where does it start?</summary><p>India first — MSMEs and Tier 2/3 markets where businesses need websites, automation, payments and customers, in their own language, at emerging-market prices. Then the same playbook rolls to SE Asia, the Middle East, Africa and Latin America before the developed world.</p></details>
+<details><summary>How does ORVEXA make money?</summary><p>Nine streams: subscriptions, transaction %, commerce commission, advertising, agent-cloud compute, API usage, enterprise contracts, creator revenue share and financial services. No single stream needs to carry the company.</p></details>
+<details><summary>Who is building it?</summary><p>ORVEXA is founded by Pankach Ray — a solo founder-operator building AI infrastructure for the emerging world, with a portfolio of live products across agents, automation, commerce and content. One founder, AI-native team, global ambition.</p></details>
+</div>
+</div></section>
+
+<section id="join" style="padding-top:20px"><div class="wrap">
+<div class="cta reveal">
+<h2 style="margin-top:0">The Future Belongs to<br><span class="grad">Whoever Builds the Layer.</span></h2>
+<p class="lead" style="margin-bottom:34px">Users, businesses, creators, developers, partners — get in at the foundation floor, before the flywheel is unstoppable.</p>
+<a class="btn" href="mailto:pankachray07@gmail.com?subject=ORVEXA%20—%20I%20want%20in" style="font-size:17px;padding:16px 38px">Claim Your Place →</a>
+</div>
+</div></section>
+
+<footer><div class="wrap foot">
+<div><a class="logo" href="#" style="font-size:17px">ORVEXA</a><p style="margin-top:12px;max-width:340px;line-height:1.7">The global operating system for business &amp; life. Founded by Pankach Ray. India → Emerging World → The World.</p></div>
+<div><b style="color:#fff">Company</b><p style="line-height:2.1;margin-top:10px"><a href="#engines">Engines</a><br><a href="#algorithm">Algorithm</a><br><a href="#roadmap">Roadmap</a><br><a href="#pricing">Pricing</a></p></div>
+<div><b style="color:#fff">Connect</b><p style="line-height:2.1;margin-top:10px"><a href="https://www.linkedin.com/in/pankachray" target="_blank" rel="noopener">LinkedIn</a><br><a href="https://github.com/hexray1" target="_blank" rel="noopener">GitHub</a><br><a href="mailto:pankachray07@gmail.com">pankachray07@gmail.com</a></p></div>
+</div>
+<div class="wrap"><p class="note">© 2026 ORVEXA. $25B is a stated 2035 target, not a current valuation. Simulator figures are illustrative models. Company names mentioned belong to their owners; ORVEXA is an independent, original build.</p></div>
+</footer>
+
+<script>
+const engines=[
+["🔍","Intent Engine","AI answers, search and discovery that own the user's question — then monetise the intent with precision ads.","Google algorithm","Ads · high margin"],
+["🛒","Commerce Flywheel","Marketplace + stores where lower prices bring buyers, buyers bring sellers, sellers lower prices again.","Amazon algorithm","Commission + logistics"],
+["🏢","Business OS","CRM, automation, websites, support and operations in one subscription businesses can't leave.","Microsoft algorithm","SaaS subscriptions"],
+["🪪","One ID Ecosystem","One identity, wallet and agent across every product. Switching cost becomes the moat.","Apple algorithm","Services revenue"],
+["🌐","Social & Creator Graph","Content, creators and community that keep attention inside ORVEXA all day.","Meta algorithm","Attention → ads"],
+["⚡","Agent Compute Cloud","The shovels of the AI gold rush: GPU-backed agent runtime every builder pays to use.","NVIDIA algorithm","Compute usage fees"],
+["💳","Payment Rails","Checkout, payouts and subscriptions for the emerging world. A small % of everything.","Stripe + Shopify algorithm","Transaction %"],
+["🤖","Agent Workforce","AI employees for sales, support, marketing and operations — intelligence sold as labour.","OpenAI algorithm","Per-agent pricing"],
+["📱","Super-App Layer","Chat, pay, shop, book, learn, earn — one app for daily life across 190 countries.","WeChat / Jio algorithm","Cross-sell everything"]];
+document.getElementById('engineGrid').innerHTML=engines.map(e=>
+`<div class="card reveal"><div class="ic">${e[0]}</div><h3>${e[1]}</h3><p>${e[2]}</p><div class="src">Source: ${e[3]}</div><div class="rev">💰 ${e[4]}</div></div>`).join('');
+const words="SEARCH ✦ CLOUD ✦ COMMERCE ✦ PAYMENTS ✦ SOCIAL GRAPH ✦ AI AGENTS ✦ COMPUTE ✦ SUPER-APP ✦ SUBSCRIPTIONS ✦ ";
+document.getElementById('tick').innerHTML=`<b>${words}</b>${words}<b>${words}</b>${words}`;
+// counters
+document.querySelectorAll('[data-count]').forEach(el=>{const t=+el.dataset.count;let c=0;const iv=setInterval(()=>{c+=Math.ceil(t/45);if(c>=t){c=t;clearInterval(iv)}el.textContent=c+(t===100?'M':t===190?'':'')},34)});
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// stars / particle network
+const cv=document.getElementById('stars'),cx=cv.getContext('2d');let W,H,pts=[];
+function size(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;
+pts=Array.from({length:Math.min(110,W/11)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.45,vy:(Math.random()-.5)*.45}))}
+size();addEventListener('resize',size);
+(function draw(){cx.clearRect(0,0,W,H);
+pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+cx.beginPath();cx.arc(p.x,p.y,1.7,0,7);cx.fillStyle='rgba(0,229,255,.8)';cx.fill()});
+for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=(a.x-b.x)**2+(a.y-b.y)**2;
+if(d<15000){cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.strokeStyle=`rgba(124,77,255,${.34*(1-d/15000)})`;cx.stroke()}}
+requestAnimationFrame(draw)})();
+// simulator
+const $=id=>document.getElementById(id);
+const fmt=v=>v>=1e9?'$'+(v/1e9).toFixed(2).replace(/\.?0+$/,'')+'B':v>=1e6?'$'+(v/1e6).toFixed(0)+'M':'$'+v.toFixed(0);
+function sim(){
+const users=+$('rUsers').value*1e6,arpu=+$('rArpu').value,margin=+$('rMargin').value/100,mult=+$('rMult').value;
+$('oUsers').textContent=$('rUsers').value+'M';$('oArpu').textContent='$'+arpu;
+$('oMargin').textContent=$('rMargin').value+'%';$('oMult').textContent=mult+'×';
+const rev=users*arpu*12,profit=rev*margin,val=profit*mult;
+$('sRev').textContent=fmt(rev);$('sProfit').textContent=fmt(profit);
+$('sVal').textContent=fmt(val);$('sGap').textContent=Math.min(999,Math.round(val/25e9*100))+'%';
+// chart: 10y compound to current settings (growth curve)
+const c=$('chart'),g=c.getContext('2d'),w=c.width,h=c.height;g.clearRect(0,0,w,h);
+const years=10,pts2=[];for(let i=0;i<=years;i++){const f=Math.pow(i/years,2.1);pts2.push(val*f)}
+const max=Math.max(25e9,val)*1.08;
+// $25B target line
+const ty=h-34-(25e9/max)*(h-70);g.setLineDash([7,6]);g.beginPath();g.moveTo(44,ty);g.lineTo(w-14,ty);
+g.strokeStyle='#ffb300';g.lineWidth=2;g.stroke();g.setLineDash([]);
+g.fillStyle='#ffb300';g.font='bold 14px sans-serif';g.fillText('$25B TARGET',w-128,ty-10);
+// area + line
+g.beginPath();pts2.forEach((v,i)=>{const x=44+i/years*(w-58),y=h-34-(v/max)*(h-70);i?g.lineTo(x,y):g.moveTo(x,y)});
+g.strokeStyle='#00e5ff';g.lineWidth=3.5;g.stroke();
+g.lineTo(w-14,h-34);g.lineTo(44,h-34);g.closePath();
+const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'rgba(124,77,255,.5)');gr.addColorStop(1,'rgba(124,77,255,0)');
+g.fillStyle=gr;g.fill();
+g.fillStyle='#9fb0d8';g.font='13px sans-serif';
+g.fillText('2026',44,h-12);g.fillText('2035',w-52,h-12);
+g.fillStyle='#fff';g.font='bold 15px sans-serif';g.fillText(fmt(val),w-118,h-44-(val/max)*(h-70));}
+['rUsers','rArpu','rMargin','rMult'].forEach(id=>$(id).addEventListener('input',sim));sim();
+</script>
+</body>
+</html>
